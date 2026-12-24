@@ -1,0 +1,52 @@
+# NAME: Muse
+# Surge 6 RULE-SET - Muse (Meta) 域名分流
+# UPDATED: 2026-12-24
+# TOTAL: 32
+# 用法: 在 Surge 配置 [Rule] 中靠前位置添加（排在通用 AI / Facebook / FINAL 规则之前）:
+# RULE-SET,<本文件 URL 或本地路径>,<你的美国节点或 AI 策略组>
+# 说明: 含鉴权 7 条，Quest/Instagram/Facebook 登录会一并走同一策略；介意连坐请改用 Muse-Core.list。
+# 参考: jingcaifeng666-prog/muse-shadowrocket-rules (2026-12-15 全网复核版)
+
+# --- 核心 4 域 ---
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,meta.ai
+
+# --- 扩展（产物 / 中继 / 想象）---
+DOMAIN-SUFFIX,museai.com
+DOMAIN-SUFFIX,ecto1.ai
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN-SUFFIX,meta-agents-apps.workers.dev
+DOMAIN,production.museai.com
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+DOMAIN,imagine.meta.com
+
+# --- 实时语音 / 听写 / AI 子域 ---
+DOMAIN-SUFFIX,hatch.club
+DOMAIN,node.hatch.one
+DOMAIN,genai-hatch-realtime.facebook.com
+DOMAIN,meta-ai-realtime.facebook.com
+DOMAIN,shortwave.facebook.com
+DOMAIN,ar-genai.graph.meta.com
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-SUFFIX,aidemos.meta.com
+
+# --- 鉴权 7 域（会连坐 Quest/Instagram/Facebook 登录）---
+DOMAIN,auth.meta.com
+DOMAIN,accountscenter.meta.com
+DOMAIN,meta.graph.meta.com
+DOMAIN,ar.graph.meta.com
+DOMAIN,graph.facebook.com
+DOMAIN,b-graph.facebook.com
+DOMAIN,www.facebook.com
+
+# --- Meta AI / Llama ---
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,llamameta.net
+DOMAIN-SUFFIX,atmeta.com
+
+# --- 社区出现过、作用未确认 ---
+DOMAIN,ep7.facebook.com
+DOMAIN-KEYWORD,muse-spark

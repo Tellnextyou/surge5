@@ -1,0 +1,26 @@
+# NAME: Muse-Core
+# Surge 6 RULE-SET - Muse (Meta) 核心版（不含鉴权，不连坐 Quest/Instagram 登录）
+# UPDATED: 2026-12-24
+# TOTAL: 20
+# 用法: RULE-SET,<本文件 URL 或本地路径>,<你的美国节点或 AI 策略组>
+
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,museai.com
+DOMAIN-SUFFIX,ecto1.ai
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN-SUFFIX,meta-agents-apps.workers.dev
+DOMAIN,production.museai.com
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+DOMAIN,imagine.meta.com
+DOMAIN-SUFFIX,hatch.club
+DOMAIN,node.hatch.one
+DOMAIN,genai-hatch-realtime.facebook.com
+DOMAIN,meta-ai-realtime.facebook.com
+DOMAIN,shortwave.facebook.com
+DOMAIN,ar-genai.graph.meta.com
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-SUFFIX,aidemos.meta.com
