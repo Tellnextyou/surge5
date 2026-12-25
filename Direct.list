@@ -1,0 +1,5 @@
+# NAME: Direct
+# Surge 6 RULE-SET - 直连（必须排在 Singapore 规则集之前）
+# UPDATED: 2026-12-25
+# TOTAL: 1
+DOMAIN,v3-awememusicpgc.amemv.com

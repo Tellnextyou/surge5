@@ -1,0 +1,10 @@
+# NAME: Singapore
+# Surge 6 RULE-SET - 新加坡节点
+# UPDATED: 2026-12-25
+# TOTAL: 6
+DOMAIN,cf-i.lcsignx.com
+DOMAIN-SUFFIX,magicrule.pages.dev
+DOMAIN-SUFFIX,amemv.com
+DOMAIN-SUFFIX,snssdk.com
+DOMAIN-SUFFIX,zijieapi.com
+DOMAIN-SUFFIX,douyinapi.com

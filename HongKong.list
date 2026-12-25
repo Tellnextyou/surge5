@@ -1,0 +1,8 @@
+# NAME: HongKong
+# Surge 6 RULE-SET - 香港节点
+# UPDATED: 2026-12-25
+# TOTAL: 4
+DOMAIN,hk-i.lcsignx.com
+DOMAIN-SUFFIX,huangguoai.com
+DOMAIN-SUFFIX,vpn07.com
+DOMAIN,dog.ssrdog.com
