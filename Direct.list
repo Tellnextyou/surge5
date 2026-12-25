@@ -1,5 +1,7 @@
 # NAME: Direct
-# Surge 6 RULE-SET - 直连（必须排在 Singapore 规则集之前）
+# Surge 6 RULE-SET - 直连（必须排在 Singapore / TikTok 规则集之前）
 # UPDATED: 2026-12-25
-# TOTAL: 1
-DOMAIN,v3-awememusicpgc.amemv.com
+# TOTAL: 2
+# 抖音音乐/音频 CDN（国内节点，直连最快）
+DOMAIN-SUFFIX,v3-awememusicpgc.amemv.com
+DOMAIN-KEYWORD,awememusicpgc
