@@ -1,7 +1,20 @@
 # NAME: Direct
-# Surge 6 RULE-SET - 直连（必须排在 Singapore / TikTok 规则集之前）
+# Surge 6 RULE-SET - 直连（抖音媒体/音乐/图片/直播，必须排在 Singapore / TikTok / DouYin-API 规则集之前）
 # UPDATED: 2026-12-25
-# TOTAL: 2
-# 抖音音乐/音频 CDN（国内节点，直连最快）
-DOMAIN-SUFFIX,v3-awememusicpgc.amemv.com
+# TOTAL: 15
+
 DOMAIN-KEYWORD,awememusicpgc
+DOMAIN-SUFFIX,douyinvod.com
+DOMAIN-SUFFIX,idouyinvod.com
+DOMAIN-SUFFIX,douyinpic.com
+DOMAIN-SUFFIX,douyincdn.com
+DOMAIN-SUFFIX,douyinstatic.com
+DOMAIN-SUFFIX,douyinliving.com
+DOMAIN-SUFFIX,byteimg.com
+DOMAIN-SUFFIX,bytecdn.com
+DOMAIN-SUFFIX,bytegecko.com
+DOMAIN-SUFFIX,byteeffecttos.com
+DOMAIN-SUFFIX,ecombdimg.com
+DOMAIN-SUFFIX,bytehwm.com
+DOMAIN-SUFFIX,zjcdn.com
+DOMAIN-SUFFIX,v3-awememusicpgc.amemv.com
